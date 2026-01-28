@@ -50,4 +50,15 @@ void main() {
     // Assert
     expect(result, 15);
   });
+
+  test(
+      'Given a string with a new line character, when the add function is called, then it should return the sum of the numbers',
+      () {
+    // Arrange
+    const numbers = '1\n2,3';
+    // Act
+    final result = add(numbers);
+    // Assert
+    expect(result, 6);
+  });
 }
