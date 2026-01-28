@@ -17,4 +17,15 @@ void main() {
     // Assert
     expect(result, 0);
   });
+
+  test(
+      'Given a single number, when the add function is called, then it should return the number',
+      () {
+    // Arrange
+    const numbers = '1';
+    // Act
+    final result = add(numbers);
+    // Assert
+    expect(result, 1);
+  });
 }
