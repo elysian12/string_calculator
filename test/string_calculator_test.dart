@@ -39,4 +39,15 @@ void main() {
     // Assert
     expect(result, 3);
   });
+
+  test(
+      'Given n numbers, when the add function is called, then it should return the sum of the numbers',
+      () {
+    // Arrange
+    const numbers = '1,2,3,4,5';
+    // Act
+    final result = add(numbers);
+    // Assert
+    expect(result, 15);
+  });
 }
