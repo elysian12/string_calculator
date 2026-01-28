@@ -72,4 +72,16 @@ void main() {
     // Assert
     expect(result, 3);
   });
+
+  test(
+      'Given a string with a negative number, when the add function is called, then it should throw an exception',
+      () {
+    // Arrange
+    const numbers = '1,-2';
+
+    // Act
+
+    // Assert
+    expect(() => add(numbers), throwsException);
+  });
 }
