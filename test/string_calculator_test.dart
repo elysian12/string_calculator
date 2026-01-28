@@ -61,4 +61,15 @@ void main() {
     // Assert
     expect(result, 6);
   });
+
+  test(
+      'Given a string with a custom delimiter, when the add function is called, then it should return the sum of the numbers',
+      () {
+    // Arrange
+    const numbers = '//;\n1;2';
+    // Act
+    final result = add(numbers);
+    // Assert
+    expect(result, 3);
+  });
 }
