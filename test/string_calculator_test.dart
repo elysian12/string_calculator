@@ -84,4 +84,23 @@ void main() {
     // Assert
     expect(() => add(numbers), throwsException);
   });
+
+  // shows all negative numbers in exception message
+
+  test(
+      'Given a string with multiple negative numbers, when the add function is called, then it should throw an exception with all negative numbers',
+      () {
+    // Arrange
+    const numbers = '1,-2,-3';
+    // Act
+    // Assert
+    expect(
+      () => add(numbers),
+      throwsA(
+        predicate(
+          (e) => e.toString().contains('-2,-3'),
+        ),
+      ),
+    );
+  });
 }

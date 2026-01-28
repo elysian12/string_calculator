@@ -17,7 +17,8 @@ int add(String numbers) {
   final parts = values.split(delimiter);
   final negativeNumbers = parts.where((part) => int.parse(part) < 0);
   if (negativeNumbers.isNotEmpty) {
-    throw Exception('Negative numbers not allowed: $negativeNumbers');
+    throw Exception(
+        'Negative numbers not allowed: ${negativeNumbers.join(',')}');
   }
   final sum = parts.map(int.parse).reduce((a, b) => a + b);
 
