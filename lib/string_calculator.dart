@@ -5,5 +5,8 @@ int add(String numbers) {
   if (numbers.length == 1) {
     return int.parse(numbers);
   }
-  return 0;
+
+  final numbersList = numbers.split(',');
+  final sum = numbersList.map(int.parse).reduce((a, b) => a + b);
+  return sum;
 }

@@ -28,4 +28,15 @@ void main() {
     // Assert
     expect(result, 1);
   });
+
+  test(
+      'Given two numbers, when the add function is called, then it should return the sum of the numbers',
+      () {
+    // Arrange
+    const numbers = '1,2';
+    // Act
+    final result = add(numbers);
+    // Assert
+    expect(result, 3);
+  });
 }
